@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agro Forte, Futuro Sustentável</title>
+    <style>
+        /* RESET E CONFIGURAÇÕES GERAIS */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f7f5;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* BARRA DE NAVEGAÇÃO */
+        header {
+            background-color: #1e4620;
+            color: #fff;
+            padding: 1rem 5%;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        header .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        header .logo span {
+            color: #8bc34a;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin-left: 20px;
+        }
+
+        nav ul li a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #8bc34a;
+        }
+
+        /* SEÇÃO HERO (BANNER PRINCIPAL) */
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=1920&q=80') no-repeat center center/cover;
+            height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: #fff;
+            padding: 0 20px;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            font-weight: 800;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin-bottom: 30px;
+        }
+
+        .hero .btn {
+            background-color: #8bc34a;
+            color: #1e4620;
+            padding: 12px 30px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 30px;
+            transition: transform 0.3s, background-color 0.3s;
+        }
+
+        .hero .btn:hover {
+            transform: scale(1.05);
+            background-color: #a2d85d;
+        }
+
+        /* SEÇÃO SOBRE / PILARES */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 40px;
+            color: #1e4620;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            border-top: 5px solid #2e7d32;
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card h3 {
+            color: #2e7d32;
+            margin-bottom: 15px;
+            font-size: 1.4rem;
+        }
+
+        /* SEÇÃO DE DESTAQUE / INOVAÇÃO */
+        .highlight-section {
+            background-color: #e8f5e9;
+            padding: 60px 20px;
+        }
+
+        .highlight-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 40px;
+        }
+
+        .highlight-text {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .highlight-text h2 {
+            color: #1e4620;
+            font-size: 2.2rem;
+            margin-bottom: 20px;
+        }
+
+        .highlight-image {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .highlight-image img {
+            width: 100%;
+            border-radius: 12px;
+            box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+        }
+
+        /* RODAPÉ */
+        footer {
+            background-color: #112a12;
+            color: #a5bda6;
+            text-align: center;
+            padding: 30px 20px;
+            margin-top: 40px;
+            font-size: 0.9rem;
+        }
+
+        footer p {
+            margin-bottom: 10px;
+        }
+
+        /* RESPONSIVIDADE (CELULAR) */
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+            nav ul li {
+                margin: 0 10px;
+            }
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+            .hero p {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">Agro<span>Forte</span></div>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#pilares">Pilares</a></li>
+                <li><a href="#inovacao">Inovação</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero" id="inicio">
+        <h1>Agro Forte, Futuro Sustentável</h1>
+        <p>Unindo a força do campo com o respeito ao meio ambiente. Descubra como a tecnologia e a preservação transformam a agricultura de amanhã.</p>
+        <a href="#pilares" class="btn">Saiba Mais</a>
+    </section>
+
+    <main class="container" id="pilares">
+        <h2 class="section-title">Nossos Pilares</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Tecnologia Verde</h3>
+                <p>Uso de inteligência artificial, drones e sensores para otimizar o plantio, reduzir o desperdício de água e aplicar recursos de forma cirúrgica.</p>
+            </div>
+            <div class="card">
+                <h3>Preservação Ativa</h3>
+                <p>Práticas de manejo que protegem o solo, conservam os recursos hídricos e promovem a biodiversidade ao redor das áreas de cultivo.</p>
+            </div>
+            <div class="card">
+                <h3>Energia Limpa</h3>
+                <p>Integração de matrizes energéticas renováveis nas fazendas, como energia solar e biomassa, reduzindo a pegada de carbono no campo.</p>
+            </div>
+        </div>
+    </main>
+
+    <section class="highlight-section" id="inovacao">
+        <div class="highlight-content">
+            <div class="highlight-text">
+                <h2>O Campo Tecnológico e Consciente</h2>
+                <p>A agricultura moderna não precisa escolher entre produtividade e sustentabilidade. Através de técnicas como a rotação de culturas, o plantio direto e o monitoramento digital do campo, conseguimos produzir mais alimentos gastando menos recursos.</p>
+                <br>
+                <p>O futuro do agronegócio é forte porque se apoia na ciência e no equilíbrio com a natureza.</p>
+            </div>
+            <div class="highlight-image">
+                <img src="https://images.unsplash.com/photo-1560493450-b15b2c91f44d?auto=format&fit=crop&w=800&q=80" alt="Tecnologia no campo">
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 AgroForte Sustentável. Todos os direitos reservados.</p>
+        <p>Projeto criado para o repositório GitHub.</p>
+    </footer>
+
+</body>
+</html>
